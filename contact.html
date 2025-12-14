@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Lato&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <div class="container header-flex">
+    <img src="images/logo.png" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="slide active" style="background-image:url('images/slide6.jpg')"></div>
+ 
+  <div class="hero-text">
+    <div>
+      <h1>Let’s Plan Your Next Adventure</h1>
+      <p>One Call Closer to Your Dream Trip</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="container contact-grid">
+
+    <form>
+      <h2>Contact Us</h2>
+
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+
+      <label>Travel Type</label>
+      <div class="radio-group">
+        <label><input type="radio" name="type"> Domestic</label>
+        <label><input type="radio" name="type"> International</label>
+      </div>
+
+      <select>
+        <option>Select Destination</option>
+        <option>Europe</option>
+        <option>Asia</option>
+        <option>Pakistan</option>
+      </select>
+
+      <label>Services</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox"> Flights</label>
+        <label><input type="checkbox"> Hotel</label>
+        <label><input type="checkbox"> Visa</label>
+      </div>
+
+      <textarea rows="4" placeholder="Message"></textarea>
+      <button>Submit</button>
+    </form>
+
+    <div class="map">
+      <iframe src="https://www.google.com/maps?q=lahore%20pakistan&output=embed"></iframe>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <img src="images/logo.png" class="footer-logo">
+  <p>© 2025 Travel Agency</p>
+</footer>
+
+</body>
+</html>
